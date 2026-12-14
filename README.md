@@ -1,3 +1,6 @@
+> [!NOTE]
+> The project was initial start from IntelliJ IDEA
+
 This is a Kotlin Multiplatform project targeting Desktop (JVM).
 
 * [/shared](./shared/src) is for code that will be shared across your Compose Multiplatform applications.
